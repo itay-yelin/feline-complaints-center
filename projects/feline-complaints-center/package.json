@@ -1,0 +1,23 @@
+{
+  "name": "feline-complaints-center",
+  "version": "1.0.0",
+  "description": "A WhatsApp bot for cats to lodge complaints with their owners",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["whatsapp", "twilio", "cats", "complaints", "humor"],
+  "author": "Feline Division of Customer Dissatisfaction",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "twilio": "^3.86.0",
+    "dotenv": "^16.0.3",
+    "nodemailer": "^6.9.1",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
