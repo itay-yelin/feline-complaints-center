@@ -174,6 +174,7 @@ module.exports = {
   parseSeverity,
   isValidEmail,
   getSeverityLabel,
+  getCategoryLabel,
   COMPLAINT_STATE,
   COMPLAINT_CATEGORIES
 };
